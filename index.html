@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SONRA — Komuta Merkezi</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      background: #050914;
+      color: #dfe9ff;
+      font-family: Arial, sans-serif;
+    }
+
+    header {
+      padding: 20px;
+      border-bottom: 1px solid #1b2943;
+      background: #080e1c;
+    }
+
+    .logo {
+      font-size: 24px;
+      letter-spacing: 4px;
+      font-weight: bold;
+    }
+
+    .subtitle {
+      color: #7e91b3;
+      margin-top: 5px;
+    }
+
+    main {
+      width: 92%;
+      max-width: 1100px;
+      margin: 30px auto;
+    }
+
+    .card {
+      background: #0b1325;
+      border: 1px solid #1b2b49;
+      border-radius: 16px;
+      padding: 24px;
+      margin-bottom: 18px;
+    }
+
+    .eyebrow {
+      color: #7ea5ef;
+      font-size: 12px;
+      letter-spacing: 3px;
+    }
+
+    h1 {
+      font-size: 38px;
+      margin-bottom: 10px;
+    }
+
+    .resources {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+    }
+
+    .resource {
+      background: #080e1a;
+      border: 1px solid #1b2b49;
+      border-radius: 14px;
+      padding: 20px;
+    }
+
+    .resource span {
+      color: #8296ba;
+    }
+
+    .resource strong {
+      display: block;
+      font-size: 27px;
+      margin-top: 8px;
+    }
+
+    .star {
+      width: 150px;
+      height: 150px;
+      margin: 25px auto;
+
+      border-radius: 50%;
+
+      background:
+        radial-gradient(
+          circle at 40% 40%,
+          #fff7c2 0%,
+          #ffd46a 10%,
+          #ee8b24 28%,
+          #742b16 55%,
+          #090d18 72%
+        );
+
+      box-shadow:
+        0 0 40px rgba(238,139,36,.35);
+    }
+
+    button {
+      background: #16294a;
+      color: white;
+      border: 1px solid #35588e;
+      border-radius: 10px;
+      padding: 12px 18px;
+      font-size: 15px;
+    }
+
+    @media (max-width: 650px) {
+      .resources {
+        grid-template-columns: 1fr;
+      }
+
+      h1 {
+        font-size: 30px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">SONRA</div>
+  <div class="subtitle">Komuta Merkezi • Prototip v0.1</div>
+</header>
+
+<main>
+
+  <section class="card">
+
+    <div class="eyebrow">
+      SONRA // S-001
+    </div>
+
+    <h1>
+      Uygarlığın karar merkezi
+    </h1>
+
+    <p>
+      Gelecek henüz yazılmadı.
+    </p>
+
+    <div class="star"></div>
+
+  </section>
+
+
+  <section class="resources">
+
+    <div class="resource">
+      <span>KÜTLE</span>
+      <strong>50.000</strong>
+    </div>
+
+    <div class="resource">
+      <span>ÖRGÜ</span>
+      <strong>20.000</strong>
+    </div>
+
+    <div class="resource">
+      <span>AKI</span>
+      <strong>2.500</strong>
+    </div>
+
+  </section>
+
+
+  <section class="card">
+
+    <div class="eyebrow">
+      SONRA ENERJİSİ
+    </div>
+
+    <h2>100,00%</h2>
+
+    <p>
+      Gelecek henüz tüketilmedi.
+    </p>
+
+    <button>
+      Komuta Sistemini Aç
+    </button>
+
+  </section>
+
+</main>
+
+</body>
+</html>
